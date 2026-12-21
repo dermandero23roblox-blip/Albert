@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albert Einstein: The Man Who Changed How We See Space and Time</title>
+<meta name="description" content="The life, discoveries, fun facts and quotes of Albert Einstein.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#04061a; --navy:#0a1030; --panel:#10183f; --line:#26316b;
+  --ink:#eceffa; --mute:#a3acd4; --gold:#e6b95a; --blue:#6fa8ff;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--void);color:var(--ink);font-family:var(--sans);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:6rem 0}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(2.1rem,5vw,3.2rem);line-height:1.1;margin-bottom:.6rem}
+.lead{color:var(--mute);max-width:56ch;margin-bottom:3rem}
+
+nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(4,6,26,.75);backdrop-filter:blur(10px);border-bottom:1px solid rgba(38,49,107,.6)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav b{font-family:var(--serif);font-size:1.3rem;color:var(--gold)}
+nav ul{display:flex;gap:1.3rem;list-style:none;font-size:.92rem}
+nav a{text-decoration:none;color:var(--mute);transition:color .2s}
+nav a:hover{color:var(--ink)}
+@media(max-width:640px){nav ul{gap:.8rem;font-size:.8rem}nav b{display:none}nav .wrap{justify-content:center}}
+
+#hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:7rem 0 5rem;overflow:hidden;
+  background:radial-gradient(ellipse at 50% 110%,#1b2a74 0%,#0a1030 45%,var(--void) 80%)}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+#hero .wrap{position:relative;z-index:2}
+#portrait{display:block;width:clamp(120px,26vw,170px);height:clamp(120px,26vw,170px);object-fit:cover;border-radius:50%;border:3px solid var(--gold);margin:0 auto 1.2rem;box-shadow:0 0 40px rgba(230,185,90,.35)}
+.dates{color:var(--gold);letter-spacing:.08em;font-size:.95rem;margin-bottom:1rem}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(3.4rem,12vw,8rem);line-height:.95}
+.formula{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:clamp(1.6rem,4.5vw,2.6rem);margin:1.4rem 0 2rem;text-shadow:0 0 28px rgba(230,185,90,.45)}
+.hero-quote{font-family:var(--serif);font-size:clamp(1.35rem,3.2vw,2rem);max-width:30ch;margin-inline:auto;line-height:1.3}
+.hero-quote small{display:block;font-family:var(--sans);font-size:.88rem;color:var(--mute);margin-top:.8rem}
+.cue{display:inline-block;margin-top:2.6rem;padding:.8rem 1.6rem;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;font-weight:500;transition:background .2s,color .2s}
+.cue:hover{background:var(--gold);color:var(--void)}
+
+#timeline{background:var(--navy)}
+.tl{position:relative;list-style:none;margin-left:.5rem}
+.tl::before{content:"";position:absolute;left:5.2rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--gold),var(--blue))}
+.tl li{position:relative;display:grid;grid-template-columns:5.2rem 1fr;gap:2.2rem;padding-bottom:2.2rem}
+.tl li::after{content:"";position:absolute;left:calc(5.2rem - 5px);top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--void);border:2px solid var(--gold)}
+.tl .yr{font-family:var(--serif);font-weight:700;font-size:1.6rem;color:var(--gold);line-height:1.2;text-align:right}
+.tl h3{font-size:1.1rem;margin-bottom:.2rem;padding-left:.6rem}
+.tl p{color:var(--mute);padding-left:.6rem;max-width:60ch}
+@media(min-width:900px){
+  .tl{margin-left:0}
+  .tl::before{left:50%;transform:translateX(-50%)}
+  .tl li{grid-template-columns:1fr 1fr;gap:0;padding-bottom:2.6rem}
+  .tl li::after{left:50%;transform:translateX(-50%)}
+  .tl .yr{grid-column:1;grid-row:1;padding-right:3rem}
+  .tl .txt{grid-column:2;padding-left:3rem}
+  .tl li:nth-child(even) .yr{grid-column:2;text-align:left;padding:0 0 0 3rem}
+  .tl li:nth-child(even) .txt{grid-column:1;grid-row:1;text-align:right;padding:0 3rem 0 0}
+  .tl li:nth-child(even) p{margin-left:auto}
+  .tl h3,.tl p{padding-left:0}
+}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.card{background:linear-gradient(160deg,var(--panel),var(--navy));border:1px solid var(--line);border-radius:18px;padding:1.6rem 1.6rem 2rem;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.card svg.pic{width:100%;height:auto;margin-bottom:1.2rem;border-radius:12px;background:rgba(4,6,26,.55)}
+.card .sym{font-family:var(--serif);font-style:italic;font-size:1.9rem;color:var(--gold);line-height:1.1;margin-bottom:.6rem}
+.card:nth-child(2) .sym{color:var(--blue)}
+.card h3{font-family:var(--serif);font-size:1.7rem;margin-bottom:.2rem}
+.card .year{color:var(--blue);font-size:.88rem;margin-bottom:.9rem}
+.card p{color:var(--mute);font-size:.98rem}
+
+#facts{background:var(--navy)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 3.5rem}
+.fact{display:flex;gap:1.1rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+.fact svg{width:54px;height:54px;flex:none;color:var(--blue);margin-top:.2rem}
+.fact h3{font-family:var(--serif);font-size:1.45rem;color:var(--gold);margin-bottom:.3rem}
+.fact p{color:var(--mute);font-size:.98rem}
+
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.word{border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;background:var(--panel)}
+.word b{font-family:var(--serif);font-size:1.35rem;color:var(--gold);display:block}
+.word i{color:var(--blue);font-style:normal;font-size:.95rem}
+.word span{display:block;color:var(--mute);font-size:.92rem;margin-top:.2rem}
+
+#quotes{text-align:center;background:radial-gradient(ellipse at 50% 0%,#17236a 0%,var(--void) 65%)}
+.qbox{min-height:15rem;display:grid;place-items:center;margin:2rem auto 2.4rem;max-width:780px;padding:0 .5rem}
+.qtext{font-family:var(--serif);font-size:clamp(1.7rem,4.6vw,2.8rem);line-height:1.25;transition:opacity .35s,transform .35s}
+.qtext.out{opacity:0;transform:translateY(8px)}
+.qtext cite{display:block;font-family:var(--sans);font-style:normal;font-size:.9rem;color:var(--blue);margin-top:1.2rem}
+button.new{font:inherit;font-weight:700;cursor:pointer;background:var(--gold);color:var(--void);border:0;border-radius:999px;padding:1rem 2.2rem;font-size:1.02rem;transition:transform .15s,box-shadow .2s}
+button.new:hover{box-shadow:0 0 30px rgba(230,185,90,.45)}
+button.new:active{transform:scale(.96)}
+.cnt{display:block;color:var(--mute);font-size:.85rem;margin-top:1rem;min-height:1.4rem}
+
+footer{padding:2.5rem 0;text-align:center;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+@media(max-width:640px){section{padding:4.2rem 0}body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>A. Einstein</b>
+  <ul>
+    <li><a href="#timeline">Life</a></li>
+    <li><a href="#discoveries">Ideas</a></li>
+    <li><a href="#facts">Fun facts</a></li>
+    <li><a href="#words">Words</a></li>
+    <li><a href="#quotes">Quotes</a></li>
+  </ul>
+</div></nav>
+
+<header id="hero">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <!-- Optional: put a photo named einstein.jpg next to this file. If it is missing, nothing is shown. -->
+    <img id="portrait" src="einstein.jpg" alt="Portrait of Albert Einstein" onerror="this.remove()">
+    <p class="dates">1879 – 1955</p>
+    <h1>Albert<br>Einstein</h1>
+    <p class="formula" aria-label="E equals m c squared">E = mc²</p>
+    <blockquote class="hero-quote">
+      “Imagination is more important than knowledge.”
+      <small>Albert Einstein, 1929</small>
+    </blockquote>
+    <a class="cue" href="#timeline">Discover his story</a>
+  </div>
+</header>
+
+<section id="timeline">
+  <div class="wrap">
+    <h2>The story of his life</h2>
+    <p class="lead">From a curious child in Germany to one of the greatest scientists in history.</p>
+    <ol class="tl">
+      <li><div class="yr">1879</div><div class="txt"><h3>Born in Ulm</h3><p>Albert was born on March 14 in Ulm, Germany. His family moved to Munich when he was a baby.</p></div></li>
+      <li><div class="yr">1895</div><div class="txt"><h3>Moves to Switzerland</h3><p>He did not enjoy his strict school in Germany. He went to Switzerland to study physics at a famous university in Zurich.</p></div></li>
+      <li><div class="yr">1902</div><div class="txt"><h3>Works at a patent office</h3><p>He could not find a job as a teacher, so he worked in an office in Bern. He thought about physics there in his free time.</p></div></li>
+      <li><div class="yr">1905</div><div class="txt"><h3>The miracle year</h3><p>In one year he wrote four amazing science papers. They included special relativity and the formula E = mc².</p></div></li>
+      <li><div class="yr">1915</div><div class="txt"><h3>General relativity</h3><p>He finished a new theory of gravity. It says that heavy objects bend space and time.</p></div></li>
+      <li><div class="yr">1919</div><div class="txt"><h3>A solar eclipse proves him right</h3><p>Scientists watched starlight bend near the Sun during an eclipse. Einstein became famous all over the world.</p></div></li>
+      <li><div class="yr">1921</div><div class="txt"><h3>Nobel Prize in Physics</h3><p>He won the prize for explaining the photoelectric effect, not for relativity.</p></div></li>
+      <li><div class="yr">1933</div><div class="txt"><h3>Moves to the United States</h3><p>He left Germany because of the Nazis. He worked at Princeton University for the rest of his life.</p></div></li>
+      <li><div class="yr">1955</div><div class="txt"><h3>Dies in Princeton</h3><p>He died on April 18 at the age of 76. His ideas still guide scientists today.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="discoveries">
+  <div class="wrap">
+    <h2>Three big ideas</h2>
+    <p class="lead">These ideas changed the way we understand time, space, matter and energy.</p>
+    <div class="cards">
+      <article class="card">
+        <svg class="pic" viewBox="0 0 200 100" role="img" aria-label="A light beam bouncing between two mirrors">
+          <g stroke="#e6b95a" stroke-width="3" stroke-linecap="round" fill="none">
+            <line x1="30" y1="14" x2="170" y2="14"/><line x1="30" y1="86" x2="170" y2="86"/>
+            <path d="M50 86L80 14L110 86L140 14" stroke="#6fa8ff" stroke-dasharray="1 7"/>
+          </g>
+          <g fill="#6fa8ff"><circle cx="80" cy="14" r="4"/><circle cx="110" cy="86" r="4"/><circle cx="140" cy="14" r="4"/><circle cx="50" cy="86" r="4"/></g>
+        </svg>
+        <div class="sym">Time is not the same for everyone</div>
+        <h3>Special relativity</h3>
+        <div class="year">1905</div>
+        <p>The speed of light is the same for everybody. Because of this, time is not fixed. A clock that moves very fast ticks more slowly than a clock that stays still.</p>
+      </article>
+      <article class="card">
+        <svg class="pic" viewBox="0 0 200 100" role="img" aria-label="A heavy planet bending a grid of space">
+          <g stroke="#6fa8ff" stroke-width="2" fill="none" stroke-linecap="round">
+            <path d="M10 10Q100 36 190 10"/><path d="M10 26Q100 62 190 26"/><path d="M10 42Q100 84 190 42"/>
+            <path d="M10 58Q100 90 190 58"/><path d="M10 74Q100 94 190 74"/>
+          </g>
+          <circle cx="100" cy="52" r="11" fill="#e6b95a"/>
+        </svg>
+        <div class="sym">Gravity bends space and time</div>
+        <h3>General relativity</h3>
+        <div class="year">1915</div>
+        <p>Gravity is not just a pulling force. Heavy objects like the Sun bend space and time around them, and other objects follow this curve. It also explains black holes and gravitational waves.</p>
+      </article>
+      <article class="card">
+        <svg class="pic" viewBox="0 0 200 100" role="img" aria-label="The Sun giving out energy">
+          <g stroke="#e6b95a" stroke-width="4" stroke-linecap="round">
+            <line x1="100" y1="14" x2="100" y2="4"/><line x1="100" y1="86" x2="100" y2="96"/>
+            <line x1="52" y1="50" x2="42" y2="50"/><line x1="148" y1="50" x2="158" y2="50"/>
+            <line x1="100" y1="14" x2="100" y2="4" transform="rotate(45 100 50)"/><line x1="100" y1="14" x2="100" y2="4" transform="rotate(135 100 50)"/>
+            <line x1="100" y1="14" x2="100" y2="4" transform="rotate(225 100 50)"/><line x1="100" y1="14" x2="100" y2="4" transform="rotate(315 100 50)"/>
+          </g>
+          <circle cx="100" cy="50" r="30" fill="#e6b95a"/>
+        </svg>
+        <div class="sym">E = mc²</div>
+        <h3>Mass and energy</h3>
+        <div class="year">1905</div>
+        <p>Mass can turn into energy. A tiny amount of mass gives a huge amount of energy. This is how the Sun shines, and it is also the idea behind nuclear power.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="facts">
+  <div class="wrap">
+    <h2>Fun facts</h2>
+    <p class="lead">Einstein was not only a genius. He was also a curious and funny person.</p>
+    <div class="facts">
+      <div class="fact">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 14l6 18-6 18-6-18z"/><circle cx="32" cy="32" r="2"/></svg>
+        <div><h3>A compass changed his life</h3><p>When he was five, his father showed him a compass. He was amazed that the needle always pointed north, and he wanted to know why.</p></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 4v16"/><path d="M22 26c0-4 4-6 10-6s10 2 10 6c0 4-4 4-4 8s4 4 4 8c0 6-4 10-10 10s-10-4-10-10c0-4 4-4 4-8s-4-4-4-8z"/><path d="M32 30v22"/></svg>
+        <div><h3>He played the violin</h3><p>He started to play at a young age and loved Mozart. He said music helped him to think.</p></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="4"/><path d="M22 20h20M22 28h20M22 36h12"/><circle cx="42" cy="46" r="5"/></svg>
+        <div><h3>He said no to a president's job</h3><p>In 1952 Israel asked him to be its president. He refused politely because he thought he was not right for politics.</p></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="18" y="6" width="28" height="52" rx="4"/><path d="M18 24h28M25 12v6M25 30v10"/></svg>
+        <div><h3>He invented a refrigerator</h3><p>With his friend Leo Szilard, he designed a fridge with no moving parts. They got a patent for it.</p></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 8v34M32 10l18 30H32M32 18L18 40h14"/><path d="M12 48h40l-6 8H18z"/></svg>
+        <div><h3>He loved sailing</h3><p>He loved to sail his small boat on lakes. He did it even though he could not swim.</p></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14a8 8 0 0 0-8 8 8 8 0 0 0-2 14 8 8 0 0 0 10 12 6 6 0 0 0 8-2 6 6 0 0 0 8 2 8 8 0 0 0 10-12 8 8 0 0 0-2-14 8 8 0 0 0-8-8 6 6 0 0 0-8-2 6 6 0 0 0-8 2z"/><path d="M32 12v38"/></svg>
+        <div><h3>Scientists kept his brain</h3><p>After he died, a doctor took his brain to study it. This was done without full permission from his family, and people still argue about it.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="words">
+  <div class="wrap">
+    <h2>Key words</h2>
+    <p class="lead">Useful words for your presentation. The pronunciation is written the way a Turkish reader would say it.</p>
+    <div class="words">
+      <div class="word"><b>relativity</b><i>reletıvıti</i><span>görelilik</span></div>
+      <div class="word"><b>spacetime</b><i>speys-taym</i><span>uzay-zaman</span></div>
+      <div class="word"><b>gravity</b><i>grevıti</i><span>kütleçekim</span></div>
+      <div class="word"><b>energy</b><i>enırci</i><span>enerji</span></div>
+      <div class="word"><b>mass</b><i>mes</i><span>kütle</span></div>
+      <div class="word"><b>speed of light</b><i>spid ov layt</i><span>ışık hızı</span></div>
+      <div class="word"><b>black hole</b><i>blek hol</i><span>kara delik</span></div>
+      <div class="word"><b>theory</b><i>thiıri (th: dil ucu)</i><span>kuram</span></div>
+      <div class="word"><b>patent</b><i>petınt</i><span>patent</span></div>
+      <div class="word"><b>curious</b><i>kyuriıs</i><span>meraklı</span></div>
+      <div class="word"><b>universe</b><i>yunivörs</i><span>evren</span></div>
+      <div class="word"><b>Nobel Prize</b><i>nobel prayz</i><span>Nobel Ödülü</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="quotes">
+  <div class="wrap">
+    <h2>Quotes from Einstein</h2>
+    <div class="qbox"><blockquote class="qtext" id="qtext" aria-live="polite"></blockquote></div>
+    <button class="new" id="qbtn" type="button">Get a random quote</button>
+    <span class="cnt" id="qcnt"></span>
+  </div>
+</section>
+
+<footer><div class="wrap">Made for an English class project. Quotes are the most commonly cited ones; the Max Born line is a famous paraphrase.</div></footer>
+
+<script>
+(function(){
+  var c=document.getElementById('stars'),x=c.getContext('2d'),w,h,s=[],mx=0,my=0;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){
+    var r=window.devicePixelRatio||1;
+    w=c.clientWidth;h=c.clientHeight;c.width=w*r;c.height=h*r;x.setTransform(r,0,0,r,0,0);
+    var n=Math.min(220,Math.floor(w*h/6500));s=[];
+    for(var i=0;i<n;i++)s.push({x:Math.random()*w,y:Math.random()*h,z:Math.random()*.9+.1,t:Math.random()*6.28});
+  }
+  function draw(t){
+    x.clearRect(0,0,w,h);
+    for(var i=0;i<s.length;i++){
+      var p=s[i],a=.35+.65*Math.abs(Math.sin(p.t+t/1500*p.z));
+      x.beginPath();x.arc(p.x+mx*p.z*18,p.y+my*p.z*18,p.z*1.5,0,6.283);
+      x.fillStyle=(i%7===0?'rgba(230,185,90,':'rgba(200,220,255,')+(reduce?.7:a)+')';
+      x.fill();
+    }
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(reduce)draw(0)});
+  addEventListener('resize',function(){size();if(reduce)draw(0)});
+  size();requestAnimationFrame(draw);
+})();
+
+var quotes=[
+  ["Imagination is more important than knowledge.","1929"],
+  ["The important thing is not to stop questioning.","1955"],
+  ["Life is like riding a bicycle. To keep your balance, you must keep moving.","1930"],
+  ["I have no special talent. I am only passionately curious.","1952"],
+  ["Try not to become a man of success, but rather try to become a man of value.","1955"],
+  ["The most beautiful thing we can experience is the mysterious.","1931"],
+  ["Education is what remains after one has forgotten what one has learned in school.","1936"],
+  ["Great spirits have always encountered violent opposition from mediocre minds.","1940"],
+  ["God does not play dice with the universe.","1926, to Max Born"]
+];
+var qt=document.getElementById('qtext'),qb=document.getElementById('qbtn'),qc=document.getElementById('qcnt');
+var cur=-1,seen=0;
+function show(i){
+  qt.innerHTML='';
+  var p=document.createElement('span');p.textContent='\u201C'+quotes[i][0]+'\u201D';
+  var c=document.createElement('cite');c.textContent='Albert Einstein, '+quotes[i][1];
+  qt.appendChild(p);qt.appendChild(c);
+}
+function next(first){
+  var i;do{i=Math.floor(Math.random()*quotes.length)}while(i===cur);
+  cur=i;
+  if(first){show(i);return}
+  qt.classList.add('out');
+  setTimeout(function(){show(i);qt.classList.remove('out')},300);
+  seen++;qc.textContent='Quotes shown: '+seen;
+}
+qb.addEventListener('click',function(){next(false)});
+next(true);
+</script>
+</body>
+</html>
