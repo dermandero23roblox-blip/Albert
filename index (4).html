@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albert Einstein: Uzay-zamanı yeniden düşünen adam</title>
+<meta name="description" content="Albert Einstein'ın hayatı, buluşları, az bilinen yönleri ve sözleri.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#04061a; --navy:#0a1030; --panel:#10183f; --line:#26316b;
+  --ink:#eceffa; --mute:#9aa4cf; --gold:#e6b95a; --blue:#6fa8ff;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--void);color:var(--ink);font-family:var(--sans);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:6rem 0}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(2.1rem,5vw,3.2rem);line-height:1.1;margin-bottom:.6rem}
+.lead{color:var(--mute);max-width:56ch;margin-bottom:3rem}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(4,6,26,.72);backdrop-filter:blur(10px);border-bottom:1px solid rgba(38,49,107,.6)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav b{font-family:var(--serif);font-size:1.3rem;color:var(--gold)}
+nav ul{display:flex;gap:1.4rem;list-style:none;font-size:.92rem}
+nav a{text-decoration:none;color:var(--mute);transition:color .2s}
+nav a:hover{color:var(--ink)}
+@media(max-width:640px){nav ul{gap:.9rem;font-size:.82rem}nav b{display:none}nav .wrap{justify-content:center}}
+
+/* HERO */
+#hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:7rem 0 5rem;overflow:hidden;
+  background:radial-gradient(ellipse at 50% 110%,#1b2a74 0%,#0a1030 45%,var(--void) 80%)}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+#hero .wrap{position:relative;z-index:2}
+.dates{color:var(--gold);letter-spacing:.08em;font-size:.95rem;margin-bottom:1rem}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(3.4rem,12vw,8rem);line-height:.95;letter-spacing:-.01em}
+.formula{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:clamp(1.6rem,4.5vw,2.6rem);margin:1.4rem 0 2rem;text-shadow:0 0 28px rgba(230,185,90,.45)}
+.hero-quote{font-family:var(--serif);font-size:clamp(1.35rem,3.2vw,2rem);max-width:30ch;margin-inline:auto;line-height:1.3}
+.hero-quote small{display:block;font-family:var(--sans);font-size:.88rem;color:var(--mute);margin-top:.8rem}
+.cue{display:inline-block;margin-top:2.6rem;padding:.8rem 1.6rem;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;font-weight:500;transition:background .2s,color .2s}
+.cue:hover{background:var(--gold);color:var(--void)}
+
+/* TIMELINE */
+#timeline{background:var(--navy)}
+.tl{position:relative;list-style:none;margin-left:.5rem}
+.tl::before{content:"";position:absolute;left:5.2rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--gold),var(--blue))}
+.tl li{position:relative;display:grid;grid-template-columns:5.2rem 1fr;gap:2.2rem;padding-bottom:2.2rem}
+.tl li::after{content:"";position:absolute;left:calc(5.2rem - 5px);top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--void);border:2px solid var(--gold)}
+.tl .yr{font-family:var(--serif);font-weight:700;font-size:1.6rem;color:var(--gold);line-height:1.2;text-align:right;padding-right:0}
+.tl h3{font-size:1.1rem;margin-bottom:.2rem;padding-left:.6rem}
+.tl p{color:var(--mute);padding-left:.6rem;max-width:60ch}
+@media(min-width:900px){
+  .tl{margin-left:0}
+  .tl::before{left:50%;transform:translateX(-50%)}
+  .tl li{grid-template-columns:1fr 1fr;gap:0;padding-bottom:2.6rem}
+  .tl li::after{left:50%;transform:translateX(-50%)}
+  .tl .yr{grid-column:1;text-align:right;padding-right:3rem;grid-row:1}
+  .tl .txt{grid-column:2;padding-left:3rem}
+  .tl li:nth-child(even) .yr{grid-column:2;text-align:left;padding:0 0 0 3rem}
+  .tl li:nth-child(even) .txt{grid-column:1;grid-row:1;text-align:right;padding:0 3rem 0 0}
+  .tl li:nth-child(even) p{margin-left:auto}
+  .tl h3,.tl p{padding-left:0}
+}
+
+/* DISCOVERIES */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.card{background:linear-gradient(160deg,var(--panel),var(--navy));border:1px solid var(--line);border-radius:18px;padding:2rem 1.7rem;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.card .sym{font-family:var(--serif);font-style:italic;font-size:2.6rem;color:var(--gold);line-height:1;margin-bottom:1rem;min-height:2.6rem}
+.card:nth-child(2) .sym{color:var(--blue)}
+.card h3{font-family:var(--serif);font-size:1.7rem;margin-bottom:.2rem}
+.card .year{color:var(--blue);font-size:.88rem;margin-bottom:.9rem}
+.card p{color:var(--mute);font-size:.98rem}
+
+/* FACTS */
+#facts{background:var(--navy)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 3.5rem}
+.fact{padding:1.4rem 0;border-top:1px solid var(--line)}
+.fact h3{font-family:var(--serif);font-size:1.45rem;color:var(--gold);margin-bottom:.3rem}
+.fact p{color:var(--mute);font-size:.98rem}
+
+/* QUOTES */
+#quotes{text-align:center;background:radial-gradient(ellipse at 50% 0%,#17236a 0%,var(--void) 65%)}
+.qbox{min-height:15rem;display:grid;place-items:center;margin:2rem auto 2.4rem;max-width:780px;padding:0 .5rem}
+.qtext{font-family:var(--serif);font-size:clamp(1.7rem,4.6vw,2.8rem);line-height:1.25;transition:opacity .35s,transform .35s}
+.qtext.out{opacity:0;transform:translateY(8px)}
+.qtext cite{display:block;font-family:var(--sans);font-style:normal;font-size:.9rem;color:var(--blue);margin-top:1.2rem}
+button.new{font:inherit;font-weight:700;cursor:pointer;background:var(--gold);color:var(--void);border:0;border-radius:999px;padding:1rem 2.2rem;font-size:1.02rem;transition:transform .15s,box-shadow .2s;box-shadow:0 0 0 0 rgba(230,185,90,.5)}
+button.new:hover{box-shadow:0 0 30px rgba(230,185,90,.45)}
+button.new:active{transform:scale(.96)}
+.cnt{display:block;color:var(--mute);font-size:.85rem;margin-top:1rem}
+
+footer{padding:2.5rem 0;text-align:center;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+
+@media(max-width:640px){section{padding:4.2rem 0}body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>A. Einstein</b>
+  <ul>
+    <li><a href="#timeline">Hayatı</a></li>
+    <li><a href="#discoveries">Buluşlar</a></li>
+    <li><a href="#facts">İlginç bilgiler</a></li>
+    <li><a href="#quotes">Sözler</a></li>
+  </ul>
+</div></nav>
+
+<header id="hero">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="dates">1879 – 1955</p>
+    <h1>Albert<br>Einstein</h1>
+    <p class="formula" aria-label="E eşittir m c kare">E = mc²</p>
+    <blockquote class="hero-quote">
+      “Hayal gücü bilgiden daha önemlidir.”
+      <small>Albert Einstein, 1929</small>
+    </blockquote>
+    <a class="cue" href="#timeline">Hikâyeyi keşfet</a>
+  </div>
+</header>
+
+<section id="timeline">
+  <div class="wrap">
+    <h2>Bir hayatın dönüm noktaları</h2>
+    <p class="lead">Ulm'daki bir bebekten, evrene bakışımızı değiştiren fizikçiye uzanan yol.</p>
+    <ol class="tl">
+      <li><div class="yr">1879</div><div class="txt"><h3>Ulm'da doğdu</h3><p>14 Mart'ta Almanya'nın Ulm kentinde, Yahudi bir ailenin çocuğu olarak dünyaya geldi.</p></div></li>
+      <li><div class="yr">1895</div><div class="txt"><h3>İsviçre'ye yöneldi</h3><p>Münih'teki katı okul düzeninden hoşlanmadı, ardından Zürih Politeknik'e girmek için İsviçre'ye gitti.</p></div></li>
+      <li><div class="yr">1902</div><div class="txt"><h3>Bern patent ofisi</h3><p>Akademik iş bulamayınca patent memuru oldu. En verimli yıllarının çoğunu bu masada geçirdi.</p></div></li>
+      <li><div class="yr">1905</div><div class="txt"><h3>Mucize yıl</h3><p>Aynı yıl içinde fotoelektrik etki, Brown hareketi, özel görelilik ve E = mc² üzerine dört çığır açan makale yayımladı.</p></div></li>
+      <li><div class="yr">1915</div><div class="txt"><h3>Genel görelilik</h3><p>Kütleçekimi, uzay-zamanın eğriliği olarak açıklayan alan denklemlerini tamamladı.</p></div></li>
+      <li><div class="yr">1919</div><div class="txt"><h3>Güneş tutulmasıyla kanıt</h3><p>Eddington'ın gözlemleri, ışığın Güneş'in yanından geçerken sapacağı öngörüsünü doğruladı. Einstein dünya çapında ünlendi.</p></div></li>
+      <li><div class="yr">1921</div><div class="txt"><h3>Nobel Fizik Ödülü</h3><p>Ödülü görelilik için değil, fotoelektrik etkiyi açıklaması nedeniyle aldı.</p></div></li>
+      <li><div class="yr">1933</div><div class="txt"><h3>Amerika'ya göç</h3><p>Nazilerin iktidara gelmesi üzerine Almanya'ya dönmedi ve Princeton'daki İleri Araştırmalar Enstitüsü'ne yerleşti.</p></div></li>
+      <li><div class="yr">1955</div><div class="txt"><h3>Princeton'da vefat etti</h3><p>18 Nisan'da 76 yaşında hayatını kaybetti. Son yıllarını tüm kuvvetleri birleştiren bir kurama adadı.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="discoveries">
+  <div class="wrap">
+    <h2>Evreni yeniden yazan üç fikir</h2>
+    <p class="lead">Zaman, uzay, kütle ve enerji hakkında bildiklerimizin temeli.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="sym">Δt′ = γΔt</div>
+        <h3>Özel görelilik</h3>
+        <div class="year">1905</div>
+        <p>Işık hızı herkes için aynıdır. Bu yüzden zaman ve uzay mutlak değildir: hızlı hareket eden bir saat daha yavaş işler, hareket yönündeki uzunluklar kısalır.</p>
+      </article>
+      <article class="card">
+        <div class="sym">G<sub>μν</sub> = 8πT<sub>μν</sub></div>
+        <h3>Genel görelilik</h3>
+        <div class="year">1915</div>
+        <p>Kütleçekim bir kuvvet değil, kütlenin uzay-zamanı bükmesidir. Kara delikleri, kütleçekimsel merceklenmeyi ve kütleçekim dalgalarını öngördü. GPS uydularının saatleri bile bu etki için düzeltilir.</p>
+      </article>
+      <article class="card">
+        <div class="sym">E = mc²</div>
+        <h3>Kütle-enerji eşdeğerliği</h3>
+        <div class="year">1905</div>
+        <p>Kütle ile enerji aynı şeyin iki yüzüdür. Küçücük bir kütle, ışık hızının karesiyle çarpılınca devasa bir enerjiye denk gelir. Yıldızların parlamasının ve nükleer enerjinin arkasındaki ilke budur.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="facts">
+  <div class="wrap">
+    <h2>Az bilinen yönleri</h2>
+    <p class="lead">Dâhi olmanın ötesinde, meraklı ve biraz da tuhaf bir insan.</p>
+    <div class="facts">
+      <div class="fact"><h3>Pusula ona dünyayı sordurdu</h3><p>Beş yaşındayken babasının hediye ettiği pusulanın iğnesinin görünmez bir güçle hep aynı yönü göstermesi onu çok etkiledi.</p></div>
+      <div class="fact"><h3>Keman çalardı</h3><p>Küçük yaştan beri keman çaldı ve Mozart'ı çok severdi. Müziğin düşünme biçimine yardımcı olduğunu söylerdi.</p></div>
+      <div class="fact"><h3>İsrail cumhurbaşkanlığını reddetti</h3><p>1952'de kendisine bu görev teklif edildi. Siyasete uygun olmadığını belirterek kibarca geri çevirdi.</p></div>
+      <div class="fact"><h3>Buzdolabı patenti aldı</h3><p>Fizikçi Leo Szilard ile birlikte, hareketli parçası olmayan bir soğutma sistemi tasarlayıp patentini aldılar.</p></div>
+      <div class="fact"><h3>Yelken tutkunuydu</h3><p>Yüzme bilmediği hâlde küçük teknesiyle göllerde yelken yapmayı çok severdi.</p></div>
+      <div class="fact"><h3>Beyni saklandı</h3><p>Ölümünden sonra beyni, patolog Thomas Harvey tarafından çıkarılıp incelenmek üzere saklandı. Bu, ailesinin tam rızasıyla olmadı ve yıllarca tartışıldı.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quotes">
+  <div class="wrap">
+    <h2>Einstein'dan sözler</h2>
+    <div class="qbox">
+      <blockquote class="qtext" id="qtext" aria-live="polite"></blockquote>
+    </div>
+    <button class="new" id="qbtn" type="button">Rastgele söz getir</button>
+    <span class="cnt" id="qcnt"></span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Sözler Türkçeye çevrilmiştir; kaynaklar ve yıllar bilinen en yaygın atıflara dayanır.</div>
+</footer>
+
+<script>
+/* Starfield */
+(function(){
+  var c=document.getElementById('stars'),x=c.getContext('2d'),w,h,s=[],mx=0,my=0;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){
+    var r=window.devicePixelRatio||1;
+    w=c.clientWidth;h=c.clientHeight;c.width=w*r;c.height=h*r;x.setTransform(r,0,0,r,0,0);
+    var n=Math.min(220,Math.floor(w*h/6500));s=[];
+    for(var i=0;i<n;i++)s.push({x:Math.random()*w,y:Math.random()*h,z:Math.random()*.9+.1,t:Math.random()*6.28});
+  }
+  function draw(t){
+    x.clearRect(0,0,w,h);
+    for(var i=0;i<s.length;i++){
+      var p=s[i],a=.35+.65*Math.abs(Math.sin(p.t+t/1500*p.z));
+      var px=p.x+mx*p.z*18,py=p.y+my*p.z*18;
+      x.beginPath();x.arc(px,py,p.z*1.5,0,6.283);
+      x.fillStyle=(i%7===0?'rgba(230,185,90,':'rgba(200,220,255,')+(reduce?.7:a)+')';
+      x.fill();
+    }
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(reduce)draw(0)});
+  addEventListener('resize',function(){size();if(reduce)draw(0)});
+  size();requestAnimationFrame(draw);
+})();
+
+/* Quotes */
+var quotes=[
+  ["Hayal gücü bilgiden daha önemlidir.","1929"],
+  ["Önemli olan sorgulamayı bırakmamaktır.","1955"],
+  ["Hayat bisiklete binmek gibidir. Dengeni korumak için hareket etmeye devam etmelisin.","1930"],
+  ["Özel bir yeteneğim yok. Sadece tutkuyla meraklıyım.","1952"],
+  ["Başarılı biri olmaya değil, değerli biri olmaya çalış.","1955"],
+  ["Yaşanabilecek en güzel duygu gizemli olandır. Tüm gerçek sanat ve bilimin kaynağı budur.","1931"],
+  ["Eğitim, okulda öğrendiklerin unutulduktan sonra geriye kalandır.","1936"],
+  ["Büyük ruhlar, sıradan zihinlerin şiddetli karşı çıkışıyla hep karşılaşmıştır.","1940"],
+  ["Tanrı evrenle zar atmaz.","1926, Max Born'a mektup"]
+];
+var qt=document.getElementById('qtext'),qb=document.getElementById('qbtn'),qc=document.getElementById('qcnt');
+var cur=-1,seen=0;
+function show(i){
+  qt.innerHTML='';
+  var p=document.createElement('span');p.textContent='“'+quotes[i][0]+'”';
+  var c=document.createElement('cite');c.textContent='Albert Einstein, '+quotes[i][1];
+  qt.appendChild(p);qt.appendChild(c);
+}
+function next(first){
+  var i;do{i=Math.floor(Math.random()*quotes.length)}while(i===cur&&quotes.length>1);
+  cur=i;
+  if(first){show(i);return}
+  qt.classList.add('out');
+  setTimeout(function(){show(i);qt.classList.remove('out')},300);
+  seen++;qc.textContent=seen+' söz getirildi, toplam '+quotes.length+' söz var';
+}
+qb.addEventListener('click',function(){next(false)});
+next(true);
+</script>
+</body>
+</html>
